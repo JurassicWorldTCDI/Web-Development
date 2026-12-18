@@ -1,13 +1,13 @@
 body {
     background-color : darkblue;
-    background-image : lineae-gradient (to bottom, darkblue, navy);
+    background-image : linear-gradient(to bottom, darkblue, navy);
     background-repeat : no-repeat;
     background-position: top center;
     font-family : Arial, sans-serif;
 }
 
 .page-header { 
-    background-image : linear-gradient (to right, purple, coral);
+    background-image : linear-gradient(to right, purple, coral);
     border-radius : 16px;
     text-align : center;
     color : white;
@@ -15,7 +15,7 @@ body {
 
 .fact-card {
     background-color : midnightblue;
-    border-radius : 12 px;
+    border-radius: 12px;
     color : white;
 }
 
